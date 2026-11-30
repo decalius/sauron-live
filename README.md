@@ -237,7 +237,7 @@ Linux/macOS:
    path/to/sauron-presentation/logs/
 ```
 
-## CLI Flags
+## CLI Flags to use
 ```
 sites_csv                 Path to sites CSV (default: sites.csv)
 --dc-csv CSV_FILE          Path to DC list CSV (default: DC_LIST.csv)
